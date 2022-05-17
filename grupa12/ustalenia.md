@@ -1,0 +1,1 @@
+Tu można umieszczać ustalenia wewnątrz grupy.
