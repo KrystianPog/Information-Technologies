@@ -3,9 +3,9 @@ Grupa 1
 
 Skład:
   1. Emil Olszewski 268789
-  2. 
-  3. 
-  4. 
+  2. Marcelina Kosiorowska 268772
+  3. Jan Wilgosz 268759
+  4. Oskar Matysik
   5. 
   6. 
   7. 
