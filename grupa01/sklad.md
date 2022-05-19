@@ -11,5 +11,5 @@ Skład:
   7. 
   8. 
 
-Lider grupy:
+Lider grupy: Emil Olszewski
 
