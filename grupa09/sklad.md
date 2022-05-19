@@ -3,7 +3,7 @@ Grupa 9
 
 Skład:
   1. Igor Hołowacz 268730
-  2. 
+  2. Wojciech Gromski 268725
   3. 
   4. 
   5. 
