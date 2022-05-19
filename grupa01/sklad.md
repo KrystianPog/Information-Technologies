@@ -2,7 +2,7 @@ Grupa 1
 =======
 
 Skład:
-  1. Maciej Ostapiuk
+  1. 
   2. 
   3. 
   4. 
