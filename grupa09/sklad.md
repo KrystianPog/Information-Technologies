@@ -2,7 +2,7 @@ Grupa 9
 =======
 
 Skład:
-  1. 
+  1. Igor Hołowacz 268730
   2. 
   3. 
   4. 

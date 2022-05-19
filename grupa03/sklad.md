@@ -5,7 +5,7 @@ Skład:
   1. Maciej Ostapiuk
   2. Arkadiusz Kijaczek
   3. Michał Wrona
-  4. Bartłomiej Drzymalski
+  4. Bartłomiej Drzymalski 268765
   5. Jakub Gładysz
   6. Radosław Tertel
   7. Krystian Pogorzelski
