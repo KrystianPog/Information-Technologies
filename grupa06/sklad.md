@@ -2,7 +2,7 @@ Grupa 6
 =======
 
 Skład:
-  1. 
+  1. Jacek Hejke
   2. 
   3. 
   4. 
