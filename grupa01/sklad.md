@@ -2,7 +2,7 @@ Grupa 1
 =======
 
 Skład:
-  1. 
+  1. Emil Olszewski 268789
   2. 
   3. 
   4. 
