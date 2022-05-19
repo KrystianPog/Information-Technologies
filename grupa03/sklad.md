@@ -7,7 +7,7 @@ Skład:
   3. Michał Wrona
   4. Bartłomiej Drzymalski 268765
   5. Jakub Gładysz
-  6. Radosław Tertel
+  6. Radosław Tertel 268738
   7. Krystian Pogorzelski
   8. 
 
