@@ -2,8 +2,8 @@ Grupa 2
 =======
 
 Skład:
-  1. Agata Kudlińska
-  2.
+  1. Jakub Antczak
+  2. Agata Kudlińska
   3.
   4.
   5.
