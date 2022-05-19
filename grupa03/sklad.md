@@ -2,13 +2,13 @@ Grupa 3
 =======
 
 Skład:
-  1. 
-  2. 
-  3. 
-  4. 
-  5. 
-  6. 
-  7. 
+  1. Maciej Ostapiuk
+  2. Arkadiusz Kijaczek
+  3. Michał Wrona
+  4. Bartłomiej Drzymalski
+  5. Jakub Gładysz
+  6. Radosław Tertel
+  7. Krystian Pogorzelski
   8. 
 
 Lider grupy:
