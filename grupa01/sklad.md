@@ -3,7 +3,7 @@ Grupa 1
 
 Skład:
   1. Emil Olszewski 268789
-  2. 
+  2. Marcelina Kosiorowska 268772
   3. 
   4. 
   5. 
