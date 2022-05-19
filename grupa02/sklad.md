@@ -2,7 +2,7 @@ Grupa 2
 =======
 
 Skład:
-  1. 
+  1. Jakub Antczak
   2. 
   3. 
   4. 
