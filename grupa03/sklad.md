@@ -2,7 +2,7 @@ Grupa 3
 =======
 
 Skład:
-  1. Maciej Ostapiuk
+  1. Maciej Ostapiuk 268810
   2. Arkadiusz Kijaczek
   3. Michał Wrona
   4. Bartłomiej Drzymalski 268765
@@ -11,5 +11,5 @@ Skład:
   7. Krystian Pogorzelski
   8. 
 
-Lider grupy:
+Lider grupy: Maciej Ostapiuk
 
