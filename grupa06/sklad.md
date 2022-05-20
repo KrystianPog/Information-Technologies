@@ -5,7 +5,7 @@ Skład:
   1. Jacek Hejke
   2. Wiktor Trykowski
   3. Agata Kurowska 255208
-  4. Kacper Pacyniak
+  4. Kacper Pacyniak 268727
   5. 
   6. 
   7. 
