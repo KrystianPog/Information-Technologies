@@ -8,7 +8,7 @@ Skład:
   4. Bartłomiej Drzymalski 268765
   5. Jakub Gładysz
   6. Radosław Tertel 268738
-  7. Krystian Pogorzelski
+  7. Krystian Pogorzelski 268740
   8. 
 
 Lider grupy: Maciej Ostapiuk
