@@ -5,7 +5,7 @@ Skład:
   1. Aleksander Rzyhak
   2. Marta Zielke 268780
   3. Ola Palka
-  4. Martyna Maciaszek
+  4. Martyna Maciaszek 268737
   5. Weronika Kuzara
   6. Zofia Berbelska
   7. 
