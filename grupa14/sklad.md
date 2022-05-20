@@ -8,7 +8,7 @@ Skład:
   4. Katarzyna Karbowska
   5. Klaudia Grzeszczyk
   6. Maciej Michalski
-  7. Wojtek Jąkalski
+  7. Wojtek Jąkalski 265719
   8. 
 
 Lider grupy: Maciej Michalski

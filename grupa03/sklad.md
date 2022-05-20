@@ -3,7 +3,7 @@ Grupa 3
 
 Skład:
   1. Maciej Ostapiuk 268810
-  2. Arkadiusz Kijaczek
+  2. Arkadiusz Kijaczek 268761
   3. Michał Wrona
   4. Bartłomiej Drzymalski 268765
   5. Jakub Gładysz

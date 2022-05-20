@@ -2,12 +2,12 @@ Grupa 10
 ========
 
 Skład:
-  1. 
-  2. 
-  3. 
-  4. 
-  5. 
-  6. 
+  1. Aleksander Rzyhak 268766
+  2. Marta Zielke 268780
+  3. Ola Palka
+  4. Martyna Maciaszek 268737
+  5. Weronika Kuzara, 268763
+  6. Zofia Berbelska
   7. 
   8. 
 
