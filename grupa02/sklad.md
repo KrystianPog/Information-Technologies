@@ -2,7 +2,7 @@ Grupa 2
 =======
 
 Skład:
-  1. Jakub Antczak
+  1. Jakub Antczak 268745
   2. Agata Kudlińska
   3. Kinga Curkowicz 268774
   4. Urszula Waszkowiak 268757
