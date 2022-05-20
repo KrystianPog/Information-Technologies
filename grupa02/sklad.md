@@ -5,7 +5,7 @@ Skład:
   1. Jakub Antczak
   2. Agata Kudlińska
   3. Kinga Curkowicz
-  4.
+  4. Urszula Waszkowiak 268757
   5.
   6.
   7.
