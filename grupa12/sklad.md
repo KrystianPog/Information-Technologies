@@ -2,14 +2,13 @@ Grupa 12
 ========
 
 Skład:
-  1. 
-  2. 
-  3. 
-  4. 
-  5. 
+  1. Weronika Olejarnik
+  2. Jakub Jaworski
+  3. Natalia Błaszczyk
+  4. Yana Negulescu
+  5. Dzmitry Pihulski
   6. 
   7. 
   8. 
 
-Lider grupy:
-
+Lider grupy: Weronika Olejarnik
