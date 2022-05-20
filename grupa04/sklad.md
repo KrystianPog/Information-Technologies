@@ -2,7 +2,7 @@ Grupa 4
 =======
 
 Skład:
-  1. 
+  1. Paulina Przybyła
   2. 
   3. 
   4. 

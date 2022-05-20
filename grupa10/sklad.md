@@ -7,7 +7,7 @@ Skład:
   3. Ola Palka
   4. Martyna Maciaszek 268737
   5. Weronika Kuzara, 268763
-  6. Zofia Berbelska
+  6. Zofia Berbelska 268736
   7. 
   8. 
 
