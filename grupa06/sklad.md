@@ -4,7 +4,7 @@ Grupa 6
 Skład:
   1. Jacek Hejke
   2. Wiktor Trykowski
-  3. 
+  3. Agata Kurowska
   4. 
   5. 
   6. 
