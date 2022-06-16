@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Całka Riemanna</title>
+        <script src="https://cdn.plot.ly/plotly-2.12.1.min.js"></script>
+    </head>
+    <body>
+        <div id="calka"></div>
+        <script>
+            var data = [{
+                x: [1,1.5, 2, 3, 4, 5],
+                y: [1,1.5*1.5, 4, 9, 16, 25],
+                mode: 'lines',
+                type: 'scatter'
+            },
+            {
+                x: [1.5, 2.5, 3.5, 4.5],
+                y: [1.5*1.5, 2.5*2.5, 3.5*3.5, 4.5*4.5],
+                width: 1,
+                align: 'left',
+                type: 'bar'
+            }];
+            var layout = {
+                title: 'Scatter Plot from Plotly',
+                xaxis: { title: 'x' },
+                yaxis: { title: 'y' },
+                width: 500,
+            };
+            Plotly.newPlot('calka', data, layout);
+        </script>
+    </body>
+</html>

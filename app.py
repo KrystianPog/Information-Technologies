@@ -1,7 +1,9 @@
-from flask import Flask
+from flask import Flask, render_template, request, flash
 
 app = Flask(__name__)
 
+app.secret_key='a'
+
 @app.route("/")
-def hello():
-    return "Hello world"
+def index():
+    return render_template("index.html")
