@@ -33,5 +33,28 @@
             };
             Plotly.newPlot('calka', data, layout, );
         </script>
+        <div id="sumalewa"></div>
+        <script>
+            var data = [{
+                x: linspace(-10,10,1000),
+                y: linspace(-10,10,1000).map(x => x*x),
+                mode: 'lines',
+                type: 'scatter'
+            },
+        
+            {
+                x: linspace(-9.5,9.5,100),
+                y: linspace(-9.5,9.5,100).map(x => x*x),
+                type: 'bar',
+                width: 0.5,
+            }];
+            var layout = {
+                title: 'Scatter Plot from Plotly',
+                xaxis: { title: 'x' },
+                yaxis: { title: 'y' },
+                width: 500,
+            };
+            Plotly.newPlot('sumalewa', data, layout, );
+        </script>
     </body>
 </html>
