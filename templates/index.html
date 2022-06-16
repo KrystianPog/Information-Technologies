@@ -6,13 +6,20 @@
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
         <title>Całka Riemanna</title>
         <script src="https://cdn.plot.ly/plotly-2.12.1.min.js"></script>
+        <script>
+            function linspace(start, stop, num, endpoint = true) {
+                const div = endpoint ? (num - 1) : num;
+                const step = (stop - start) / div;
+                return Array.from({length: num}, (_, i) => start + step * i);
+            }
+        </script>
     </head>
     <body>
         <div id="calka"></div>
         <script>
             var data = [{
-                x: [1,1.5, 2, 3, 4, 5],
-                y: [1,1.5*1.5, 4, 9, 16, 25],
+                x: linspace(-10,10,1000),
+                y: linspace(-10,10,1000).map(x => x*x),
                 mode: 'lines',
                 fill: 'tozeroy',
                 fillcolor: '#8080ff',
@@ -24,7 +31,7 @@
                 yaxis: { title: 'y' },
                 width: 500,
             };
-            Plotly.newPlot('calka', data, layout);
+            Plotly.newPlot('calka', data, layout, );
         </script>
     </body>
 </html>
