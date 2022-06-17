@@ -15,45 +15,101 @@
         </script>
     </head>
     <body>
-        <div id="calka"></div>
+        <div id="calka" style="margin-left: auto; margin-right: auto;"></div>
         <script>
             var data = [{
                 x: linspace(-10,10,1000),
-                y: linspace(-10,10,1000).map(x => x*x),
+                y: linspace(-10,10,1000).map(x => Math.atan(x)),
                 mode: 'lines',
                 fill: 'tozeroy',
                 fillcolor: '#8080ff',
                 type: 'scatter'
             }];
             var layout = {
-                title: 'Scatter Plot from Plotly',
+                title: 'Całka arctg(x) dla x od -10 do 10',
                 xaxis: { title: 'x' },
                 yaxis: { title: 'y' },
                 width: 500,
+                showlegend: false,
             };
             Plotly.newPlot('calka', data, layout, );
         </script>
-        <div id="sumalewa"></div>
-        <script>
-            var data = [{
-                x: linspace(0,10,1000),
-                y: linspace(0,10,1000).map(x => x*x),
-                mode: 'lines',
-                type: 'scatter'
-            },
-            {
-                x: linspace(0,9.9,100),
-                y: linspace(0,9.9,100).map(x => x*x),
-                type: 'bar',
-                width: 0.1,
-            }];
-            var layout = {
-                title: 'Scatter Plot from Plotly',
-                xaxis: { title: 'x' },
-                yaxis: { title: 'y' },
-                width: 500,
-            };
-            Plotly.newPlot('sumalewa', data, layout, );
-        </script>
+        <div class="plots" style="display: flex">
+            <div id="sumalewa" class="riemann" style="flex:auto"></div>
+            <script>
+                var data = [{
+                    x: linspace(-10,10,1000),
+                    y: linspace(-10,10,1000).map(x => Math.atan(x)),
+                    mode: 'lines',
+                    type: 'scatter'
+                },
+                {
+                    x: linspace(-9.5,9.5,20),
+                    y: linspace(-10,9,20).map(x => Math.atan(x)),
+                    type: 'bar',
+                    width: 1,
+                }];
+                var suma = linspace(-10,9,20).map(x => Math.atan(x)).reduce((a,b) => a+b)*20;
+                var tytul = 'Lewa suma Riemanna: ' + suma.toFixed(2);
+                var layout = {
+                    title: tytul,
+                    xaxis: { title: 'x' },
+                    yaxis: { title: 'y' },
+                    width: 500,
+                    showlegend: false,
+                };
+                Plotly.newPlot('sumalewa', data, layout, );
+            </script>
+            <div id="sumaprawa" class="riemann" style="flex:auto"></div>
+            <script>
+                var data = [{
+                    x: linspace(-10,10,1000),
+                    y: linspace(-10,10,1000).map(x => Math.atan(x)),
+                    mode: 'lines',
+                    type: 'scatter'
+                },
+                {
+                    x: linspace(-9.5,9.5,20),
+                    y: linspace(-9,10,20).map(x => Math.atan(x)),
+                    type: 'bar',
+                    width: 1,
+                }];
+                var suma = linspace(-9,10,20).map(x => Math.atan(x)).reduce((a,b) => a+b)*20;
+                var tytul = 'Prawa suma Riemanna: ' + suma.toFixed(2);
+                var layout = {
+                    title: tytul,
+                    xaxis: { title: 'x' },
+                    yaxis: { title: 'y' },
+                    width: 500,
+                    showlegend: false,
+                };
+                Plotly.newPlot('sumaprawa', data, layout, );
+            </script>
+            <div id="sumasrodkowa" class="riemann" style="flex:auto"></div>
+            <script>
+                var data = [{
+                    x: linspace(-10,10,1000),
+                    y: linspace(-10,10,1000).map(x => Math.atan(x)),
+                    mode: 'lines',
+                    type: 'scatter'
+                },
+                {
+                    x: linspace(-9.5,9.5,20),
+                    y: linspace(-9.5,9.5,20).map(x => Math.atan(x)),
+                    type: 'bar',
+                    width: 1,
+                }];
+                var suma = linspace(-9.5,9.5,20).map(x => Math.atan(x)).reduce((a,b) => a+b)*20;
+                var tytul = 'Suma Riemanna dla punktów środkowych ' + suma.toFixed(2);
+                var layout = {
+                    title: tytul,
+                    xaxis: { title: 'x' },
+                    yaxis: { title: 'y' },
+                    width: 500,
+                    showlegend: false,
+                };
+                Plotly.newPlot('sumasrodkowa', data, layout, );
+            </script>
+        </div>
     </body>
 </html>
