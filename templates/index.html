@@ -1,283 +1,14 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <meta charset="UTF-8">
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="stylesheet.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
         <title>Całka Riemanna</title>
-		<link rel="stylesheet" href={{ url_for('static', filename='css/style.css')}}>
-        <script src="https://cdn.plot.ly/plotly-2.12.1.min.js"></script>
-        <script>
-            function linspace(start, stop, num, endpoint = true) {
-                const div = endpoint ? (num - 1) : num;
-                const step = (stop - start) / div;
-                return Array.from({length: num}, (_, i) => start + step * i);
-            }
-            function get_points(){
-                var start = Number(document.getElementById("start").value);
-                var end = Number(document.getElementById("end").value);
-                return linspace(start, end, 1000);
-            }
-            function get_width(){
-                var start = Number(document.getElementById("start").value);
-                var end = Number(document.getElementById("end").value);
-                var steps = Number(document.getElementById("steps").value);
-                var delta = Math.abs(start - end) / steps;
-                return delta;
-            }
-            function get_xpoints(){
-                var start = Number(document.getElementById("start").value);
-                var end = Number(document.getElementById("end").value);
-                var steps = Number(document.getElementById("steps").value);
-                var delta = Math.abs(start - end) / steps;
-                return linspace(start+delta/2, end-delta/2, steps);
-            }
-            function get_ypoinst_left(){
-                var start = Number(document.getElementById("start").value);
-                var end = Number(document.getElementById("end").value);
-                var steps = Number(document.getElementById("steps").value);
-                var delta = Math.abs(start - end) / steps;
-                return linspace(start, end-delta, steps);
-            }
-            function get_ypoinst_right(){
-                var start = Number(document.getElementById("start").value);
-                var end = Number(document.getElementById("end").value);
-                var steps = Number(document.getElementById("steps").value);
-                var delta = Math.abs(start - end) / steps;
-                return linspace(start+delta, end, steps);
-            }
-            function get_ypoinst_center(){
-                var start = Number(document.getElementById("start").value);
-                var end = Number(document.getElementById("end").value);
-                var steps = Number(document.getElementById("steps").value);
-                var delta = Math.abs(start - end) / steps;
-                return linspace(start+delta/2, end-delta/2, steps);
-            }
-            var func_display = [];
-            var func_calc = [];
-            let elements = [
-                {   
-                    "name": 0,
-                    "display_value": 0,
-                    "calc_value": 0
-                },
-                {
-                    "name": 1,
-                    "display_value": 1,
-                    "calc_value": 1
-                },
-                {
-                    "name": 2,
-                    "display_value": 2,
-                    "calc_value": 2
-                },
-                {
-                    "name": 3,
-                    "display_value": 3,
-                    "calc_value": 3
-                },
-                {
-                    "name": 4,
-                    "display_value": 4,
-                    "calc_value": 4
-                },
-                {
-                    "name": 5,
-                    "display_value": 5,
-                    "calc_value": 5
-                },
-                {
-                    "name": 6,
-                    "display_value": 6,
-                    "calc_value": 6
-                },
-                {
-                    "name": 7,
-                    "display_value": 7,
-                    "calc_value": 7
-                },
-                {
-                    "name": 8,
-                    "display_value": 8,
-                    "calc_value": 8
-                },
-                {
-                    "name": 9,
-                    "display_value": 9,
-                    "calc_value": 9
-                },
-                //10
-                {
-                    "name": "+",
-                    "display_value": "+",
-                    "calc_value": "+"
-                },
-                //11
-                {
-                    "name": "-",
-                    "display_value": "-",
-                    "calc_value": "-"
-                },
-                //12
-                {
-                    "name": "*",
-                    "display_value": "*",
-                    "calc_value": "*"
-                },
-                //13
-                {
-                    "name": "/",
-                    "display_value": "/",
-                    "calc_value": "/"
-                },
-                //14
-                {
-                    "name": "x^2",
-                    "display_value": "x^2",
-                    "calc_value": "Math.pow(x,2)"
-                },
-                //15
-                {
-                    "name": "(",
-                    "display_value": "(",
-                    "calc_value": "("
-                },
-                //16
-                {
-                    "name": ")",
-                    "display_value": ")",
-                    "calc_value": ")"
-                },
-                //17
-                {
-                    "name": "sin",
-                    "display_value": "sin(",
-                    "calc_value": "Math.sin("
-                },
-                //18
-                {
-                    "name": "cos",
-                    "display_value": "cos(",
-                    "calc_value": "Math.cos("
-                },
-                //19
-                {
-                    "name": "tg",
-                    "display_value": "tg(",
-                    "calc_value": "Math.tan("
-                },
-                //20
-                {
-                    "name": "asin",
-                    "display_value": "asin(",
-                    "calc_value": "Math.asin("
-                },
-                //21
-                {
-                    "name": "acos",
-                    "display_value": "acos(",
-                    "calc_value": "Math.acos("
-                },
-                //22
-                {
-                    "name": "atg",
-                    "display_value": "atg(",
-                    "calc_value": "Math.atan("
-                },
-                //23
-                {
-                    "name": "sqrt",
-                    "display_value": "sqrt(",
-                    "calc_value": "Math.sqrt("
-                },
-                //24
-                {
-                    "name": "pi",
-                    "display_value": "π",
-                    "calc_value": "Math.PI"
-                },
-                //25
-                {
-                    "name": "e",
-                    "display_value": "e",
-                    "calc_value": "Math.E"
-                },
-                //26
-                {
-                    "name": "x",
-                    "display_value": "x",
-                    "calc_value": "x"
-                },
-                //27
-                {
-                    "name": "exp",
-                    "display_value": "exp(",
-                    "calc_value": "Math.exp("
-                },
-                //28
-                {
-                    "name": ".",
-                    "display_value": ".",
-                    "calc_value": "."
-                },
-                //29
-                {
-                    "name": "ln",
-                    "display_value": "ln(",
-                    "calc_value": "Math.log("
-                },
-                //30
-                {
-                    "name": "log",
-                    "display_value": "log(",
-                    "calc_value": "Math.log10("
-                },
-                //31
-                {
-                    "name": "x^3",
-                    "display_value": "x^3",
-                    "calc_value": "Math.pow(x,3)"
-                },
-                //32
-                {
-                    "name": "^",
-                    "display_value": "^",
-                    "calc_value": "**"
-                },
-            ];
-            function func_input(element){
-                func_display.push(elements[element].display_value);
-                document.getElementById("func_display").value = func_display.join("");
-                func_calc.push(elements[element].calc_value);
-                document.getElementById("func_calc").value = func_calc.join("");
-            }
-            function func_delete(){
-                if (func_display.length > 0){
-                    func_display.pop();
-                    func_calc.pop();
-                    document.getElementById("func_display").value = func_display.join("");
-                    document.getElementById("func_calc").value = func_calc.join("");
-                }
-            }
-            function func_clear(){
-                func_display = [];
-                func_calc = [];
-                document.getElementById("func_display").value = "";
-                document.getElementById("func_calc").value = "";
-            }
-            function my_func(){
-                return func_calc.join("");
-            }
-            function eval_func(points){
-                var result = [];
-                for (var i = 0; i < points.length; i++){
-                    x=points[i];
-                    result.push(eval(my_func()));
-                }
-                return result;
-            }
-        </script>
+		<link rel="stylesheet" href="style.css" type="text/css"/>
     </head>
+
     <body>
         <div id="func_input">
             <label class="input_label" for="func_display">Uwaga! np. 9x nie zadziała należy wpisać 9*x</label>
@@ -491,5 +222,34 @@
                 }, 100);
             </script>
         </div>
+
+        <main class="flexcolumn">
+
+            <!--Content-->
+            <section class="content">
+                <h1>Aplikacja do przedstawienia całki Riemanna</h1>
+                <p>Strona internetowa, będąca zadaniem projektowym, służy do przedstawienia całki Riemanna</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum venenatis neque varius, venenatis elit sit amet, aliquam diam. In placerat ullamcorper tellus, pretium sodales augue imperdiet vitae. In vitae sollicitudin massa, et pretium lorem. Duis sit amet orci tellus. Donec finibus imperdiet enim, eget blandit enim ornare ac. Nulla gravida elementum turpis, a mollis ante consequat dictum. </p>
+            </section>
+
+            <!--Sidebar-->
+            <section class="sidebar">
+                <img src="Bernard_Riemann.png" style="width:90%;margin: 5px;align-self: center;" alt="Bernard_Riemann">
+                <p>Bernard Riemann</p>
+            </section>
+        
+        </main>
+        
+
+        <!--Navigation-->
+        <nav>
+            <ul>
+                <li style="float:left"><a href="index.html">Strona Główna</a></li>
+                <li><a href="autorzy.html">Autorzy</a></li>
+                <li><a href="riemann.html">Aplikacja</a></li>
+            </ul>
+        </nav>
     </body>
+
+
 </html>
