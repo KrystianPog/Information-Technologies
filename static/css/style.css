@@ -25,12 +25,19 @@ body
 	border-radius: 40px;
     position: relative;
     flex: 2;
+	text-align: justify;
 }
 
 h1 {
     letter-spacing: 2px;
     padding: 0px 10px;
     font-size: larger;
+}
+
+h2 {
+	padding: 0px 10px;
+    text-indent: 10px;
+    font-size: medium;
 }
 
 p {
