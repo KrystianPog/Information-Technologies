@@ -192,11 +192,13 @@ button:hover
 	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
 	margin: 8px;
 	width: 50%;
+	align-items: center;
 }
 .container {
 	padding: 0 16px;
+	align-items: center;
 }
 #content{
-	padding: 50px;
-	margin: 50px;
+	padding: 25px;
+	margin: 25px;
 }
