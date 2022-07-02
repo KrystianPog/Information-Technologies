@@ -46,6 +46,19 @@ p {
     text-indent: 10px;
     font-size: medium;
 }
+
+.link
+{
+	color: #060606;
+	text-decoration: none;
+	
+}
+
+.link:hover
+{
+	color: #161616;
+}
+
 nav {
 	padding: 10px;
 }
