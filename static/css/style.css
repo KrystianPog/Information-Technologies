@@ -1,6 +1,6 @@
 body
 {
-	background-color: #fbf2b6;
+	background-color: #b3d9ff;
 	font-family: Calibri;
 	font-size: 20px;
 	color: #060606;
@@ -47,6 +47,8 @@ button
 	margin: 10px;
 	width: 500px;
 	display: inline-block;
+	border-radius: 10%;
+	overflow: hidden;
 }
 
 .parameters
@@ -59,6 +61,8 @@ button
 	margin: 10px;
 	width: 500px;
 	display: inline-block;
+	border-radius: 10%;
+	overflow: hidden;
 }
 #steps{
 	-webkit-appearance: none;
