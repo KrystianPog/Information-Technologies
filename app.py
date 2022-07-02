@@ -11,3 +11,7 @@ def index():
 @app.route("/riemann", methods=["POST","GET"])
 def riemann():
     return render_template("riemann.html")
+
+@app.route("/autorzy", methods=["POST","GET"])
+def autorzy():
+    return render_template("autorzy.html")
