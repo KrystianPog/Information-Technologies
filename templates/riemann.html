@@ -392,6 +392,8 @@
                     <button onclick=set_start(0)>0</button>
                     <button onclick=set_start(Math.PI/2)>π/2</button>
                     <button onclick=set_start(Math.PI)>π</button>
+                    <button onclick=set_start(Math.PI*2)>2π</button>
+                    <button onclick=set_start(Math.E)>e</button>
                 </span>
             </div>
             <div class="end">
@@ -408,10 +410,17 @@
                     <button onclick=set_end(0)>0</button>
                     <button onclick=set_end(Math.PI/2)>π/2</button>
                     <button onclick=set_end(Math.PI)>π</button>
+                    <button onclick=set_end(Math.PI*2)>2π</button>
+                    <button onclick=set_end(Math.E)>e</button>
                 </span>
             </div>
             <div class="steps">
-                <label for="steps">Ilość kroków:</label>
+                <script>
+                    setInterval(function(){
+                        document.getElementById("steps_label") = "Ilość kroków: " + get_steps();
+                    }, 100);
+                </script>
+                <label id="steps_label" for="steps"></label>
                 <input type="range" id="steps" name="steps" step="1" min=3 max=1000 value="3"> 
             </div>
         </div>
