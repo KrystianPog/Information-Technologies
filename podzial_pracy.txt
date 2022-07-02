@@ -1,6 +1,8 @@
 Igor Hołowacz
 
 Alicja Kasprzyk
+- stworzenie pliku css do obsługi strony z aplikacją
+- udział w poprawkach końcowych
 
 Agata Kurowska
 - opracowanie strony tytułowej i zakładki autorzy
