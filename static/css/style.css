@@ -107,7 +107,10 @@ button
 	margin: 3px;
 	background-color: #ffffff;
 }
-
+button:hover
+{
+	background-color: #bfdbf6;
+}
 #calka
 {
 	margin: 10px;
