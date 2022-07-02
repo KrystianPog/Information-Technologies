@@ -9,5 +9,5 @@ def index():
     return render_template("index.html")
 
 @app.route("/riemann", methods=["POST"])
-def index():
+def riemann():
     return render_template("riemann.html")
