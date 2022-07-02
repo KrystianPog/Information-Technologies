@@ -361,7 +361,10 @@
                     paper_bgcolor: 'rgba(235,235,235,0.7)',
                     plot_bgcolor: 'rgba(235,235,235,1)'
                 };
-                    Plotly.newPlot('calka', data, layout);
+                var config ={
+                    displayModeBar: false
+                };
+                    Plotly.newPlot('calka', data, layout,config);
                 }, 100);
         </script>
         <div class="parameters">
@@ -409,7 +412,10 @@
                         paper_bgcolor: 'rgba(235,235,235,0.7)',
                         plot_bgcolor: 'rgba(235,235,235,1)'
                     };
-                    Plotly.newPlot('sumalewa', data, layout, );
+                    var config ={
+                        displayModeBar: false
+                    };
+                    Plotly.newPlot('sumalewa', data, layout,config);
                 }, 100);
             </script>
             <div id="sumaprawa" class="riemann"></div>
@@ -442,7 +448,10 @@
                         paper_bgcolor: 'rgba(235,235,235,0.7)',
                         plot_bgcolor: 'rgba(235,235,235,1)'
                     };
-                    Plotly.newPlot('sumaprawa', data, layout, );
+                    var config ={
+                        displayModeBar: false
+                    };
+                    Plotly.newPlot('sumaprawa', data, layout, config);
                 }, 100);
             </script>
             <div id="sumasrodkowa" class="riemann"></div>
@@ -475,7 +484,10 @@
                         paper_bgcolor: 'rgba(235,235,235,0.7)',
                         plot_bgcolor: 'rgba(235,235,235,1)'
                     };
-                    Plotly.newPlot('sumasrodkowa', data, layout, );
+                    var config ={
+                        displayModeBar: false
+                    };
+                    Plotly.newPlot('sumasrodkowa', data, layout, config);
                 }, 100);
             </script>
         </div>
@@ -483,9 +495,9 @@
         <!--Navigation-->
         <nav>
             <ul>
-                <li style="float:left"><a href="index.html">Strona Główna</a></li>
-                <li><a href="autorzy.html">Autorzy</a></li>
-                <li><a href="riemann.html">Aplikacja</a></li>
+                <li style="float:left"><a href="/">Strona Główna</a></li>
+                <li><a href="/autorzy">Autorzy</a></li>
+                <li><a href="/riemann">Aplikacja</a></li>
             </ul>
         </nav>
     </body>
