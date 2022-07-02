@@ -33,6 +33,12 @@ h1 {
     font-size: larger;
 }
 
+h2 {
+	padding: 0px 10px;
+    text-indent: 10px;
+    font-size: medium;
+}
+
 p {
     padding: 0px 10px;
     text-indent: 10px;
