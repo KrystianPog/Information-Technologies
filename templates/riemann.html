@@ -417,7 +417,7 @@
             <div class="steps">
                 <script>
                     setInterval(function(){
-                        document.getElementById("steps_label") = "Ilość kroków: " + get_steps();
+                        document.getElementById("steps_label").innerHTML = "Ilość kroków: " + get_steps();
                     }, 100);
                 </script>
                 <label id="steps_label" for="steps"></label>
