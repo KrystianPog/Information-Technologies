@@ -1,0 +1,9 @@
+Igor Hołowacz
+
+Alicja Kasprzyk
+
+Agata Kurowska
+- opracowanie strony tytułowej i zakładki autorzy
+- edycja pliku css do obsługi wyżej wymienionych
+
+Krystian Pogorzelski
