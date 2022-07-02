@@ -415,13 +415,13 @@
                 </span>
             </div>
             <div class="steps">
+                <label id="steps_label" for="steps">Ilość kroków: </label>
+                <input type="range" id="steps" name="steps" step="1" min=3 max=1000 value="3">
                 <script>
                     setInterval(function(){
-                        document.getElementById("steps_label").innerHTML = "Ilość kroków: " + get_steps();
+                        document.getElementById("steps_label").innerHTML = "Ilość kroków: " + document.getElementById("steps").value;
                     }, 100);
-                </script>
-                <label id="steps_label" for="steps"></label>
-                <input type="range" id="steps" name="steps" step="1" min=3 max=1000 value="3"> 
+                </script> 
             </div>
         </div>
         <div class="plots">
