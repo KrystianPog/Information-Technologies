@@ -14,3 +14,5 @@ Agata Kurowska
 - edycja pliku css do obsługi wyżej wymienionych
 
 Krystian Pogorzelski
+- poprawa strony z autorami oraz dadanie css do jej obsługi
+- dopracowanie strony tytułowej
