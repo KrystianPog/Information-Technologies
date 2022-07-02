@@ -8,6 +8,6 @@ app.secret_key='a'
 def index():
     return render_template("index.html")
 
-@app.route("/riemann")
+@app.route("/riemann", methods=["POST"])
 def index():
-    return render_template("index.html")
+    return render_template("riemann.html")
