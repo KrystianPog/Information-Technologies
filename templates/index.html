@@ -6,7 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
         <title>Całka Riemanna</title>
-		<link rel="stylesheet" href="style.css" type="text/css"/>
+		<link rel="stylesheet" href={{url_for('static', filename='css/style.css')}}>
     </head>
 
     <body>
@@ -21,7 +21,7 @@
 
             <!--Sidebar-->
             <section class="sidebar">
-                <img src="Bernard_Riemann.png" style="width:90%;margin: 5px;align-self: center;" alt="Bernard_Riemann">
+                <img src={{url_for('static', filename='Bernard_Riemann.png')}} style="width:90%;margin: 5px;align-self: center;" alt="Bernard_Riemann">
                 <p>Bernard Riemann</p>
             </section>
         
@@ -31,9 +31,9 @@
         <!--Navigation-->
         <nav>
             <ul>
-                <li style="float:left"><a href="index.html">Strona Główna</a></li>
-                <li><a href="autorzy.html">Autorzy</a></li>
-                <li><a href="riemann.html">Aplikacja</a></li>
+                <li style="float:left"><a href="/">Strona Główna</a></li>
+                <li><a href="/autorzy">Autorzy</a></li>
+                <li><a href="/riemann">Aplikacja</a></li>
             </ul>
         </nav>
     </body>
