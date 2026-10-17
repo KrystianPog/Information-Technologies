@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="stylesheet.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Całka Riemanna</title>
+		<link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    </head>
+
+    <body>
+        <!--Navigation-->
+        <nav>
+            <ul>
+                <li style="float:left"><a href="/" method="post">Strona Główna</a></li>
+                <li><a href="/autorzy" method="post">Autorzy</a></li>
+                <li><a href="/riemann" method="post">Aplikacja</a></li>
+            </ul>
+        </nav>
+
+        <main class="flexcolumn">
+
+            <!--Content-->
+            <section class="content">
+                <div id="content">
+                    <h1>Aplikacja do przedstawienia całki Riemanna</h1>
+                    <p >Strona internetowa, będąca zadaniem projektowym, służy do przedstawienia całki Riemanna.</p>
+                    <p >Sumą częściową Riemanna nazywamy liczbę będącą sumą iloczynów wartości funkcji f w punkcie środkowym q i długości podprzedziału przedziału.</p>
+                    <p>Funkcję nazywamy całkowalną w sensie Riemanna, jeśli dla dla dowolnego ciągu normalnego podziałów przedziału istnieje granica sumy częściowej Riemanna.</p>
+                    <p>Całkę Riemanna w interpretacji geometrycznej określa się jako "zorientowane pole pod wykresem". Całka to operator przypisujący danej rzeczywistej funkcji ograniczonej określonej na przedziale pewną liczbę rzeczywistą, którą można rozumieć jako pole powierzchni między jej wykresem a osią odciętych. Wartością całki jest suma pól powierzchni obszarów znajdujących się na dodatniej części osi rzędnych, pomniejeszona o sumę pół obszarów znajdujących się na części ujemnej.</p>
+                    <p>W aplikacji możliwe jest określenie wzoru funkcji całkowanej, początku i końca przedziału oraz jego podział. </p>
+                    <p>Wynikiem działania aplikacji są wykresy przedstawiające funkcję całkowaną, lewą oraz prawą sumę Riemanna, a także sumę Riemanna dla punktów środkowych.</p>
+                    <img src="https://latex.codecogs.com/svg.image?\int_{a}^{b}f(x)dx&space;=&space;\displaystyle&space;\lim_{n&space;\to&space;\infty}\sum_{i=1}^{n}f(q_{i})\&space;\Delta&space;p_{i}" style="width: 90%; margin: 5px; align-self: center" alt="Wzór"/>
+                    <p>Więcej informacji: <a class="link" href="https://pl.wikipedia.org/wiki/Ca%C5%82ka_Riemanna">Całka Riemanna – Wikipedia, wolna encyklopedia.</a></p>
+                </div>
+            </section>
+
+            <!--Sidebar-->
+            <section class="sidebar">
+                <img src="{{url_for('static', filename='Bernard_Riemann.png')}}" style="width:90%;margin: 5px;align-self: center;" alt="Bernard_Riemann">
+                <h2>Bernard Riemann</h2>
+            </section>
+        
+        </main>
+    </body>
+
+
+</html>
